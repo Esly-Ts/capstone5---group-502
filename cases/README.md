@@ -1,30 +1,9 @@
-# Case Documentation
+# Case File Location
 
-This directory is intended to store case documentation for the Capstone 5 project.
+The ten Capstone 5 case files are maintained in the assignment-required directory:
 
-## Case List
+`data/cases/case01.md` through `data/cases/case10.md`.
 
-The case documentation will be organized using the following naming convention:
+The former duplicate copies in this directory have been removed to avoid conflicting versions. Keep only one canonical copy of each case under `data/cases/`.
 
-- Case 01
-- Case 02
-- Case 03
-- Case 04
-- Case 05
-- Case 06
-- Case 07
-- Case 08
-- Case 09
-- Case 10
-
-## Documentation Guidelines
-
-1. Document each case in a structured and consistent format.
-2. Use information from sources permitted by the assignment guidelines.
-3. Do not include patient identities or confidential health information.
-4. Ensure that every document has a traceable source.
-5. Do not copy complete case documents until permission has been confirmed in the assignment guidelines.
-
-## Status
-
-The case documentation directory has been initialized. Individual case documents will be added after reviewing the assignment guidelines.
+All case files are fictional and must remain fictional. Do not add real or anonymized patient information.

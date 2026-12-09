@@ -10,7 +10,7 @@
 | Tanggal keluar  | 09-10-2026 |
 | DPJP  | dr. Fajar Nugroho, Sp.JP (fiktif) |
 
-EKG: atrial fibrilasi resp**Keluhan utama:** sesak napas memberat sejak 2 hari, terutama saat berbaring. 
+**Keluhan utama:** sesak napas memberat sejak 2 hari, terutama saat berbaring. 
 
 **Riwayat penyakit sekarang:** sering terbangun malam karena sesak, harus tidur dengan 3 bantal, kedua tungkai bengkak sejak 1 minggu. 
 
@@ -29,7 +29,7 @@ EKG: atrial fibrilasi resp**Keluhan utama:** sesak napas memberat sejak 2 hari, 
 | Natrium  | 136 mmol/l  | 135-145 |
 | Kalium  | 3,9 mmol/l  | 3,5-5,0 |
 
-on ventrikel cepat (QRS rate 118x/menit), LVH. Foto toraks: kardiomegali (CTR 64%), edema paru, efusi pleura bilateral minimal. Ekokardiografi (04-10-2026): EF 35%, dilatasi LA dan LV, hipertrofi LV konsentrik. 
+EKG: atrial fibrilasi dengan respons ventrikel cepat (QRS rate 118x/menit), LVH. Foto toraks: kardiomegali (CTR 64%), edema paru, efusi pleura bilateral minimal. Ekokardiografi (04-10-2026): EF 35%, dilatasi LA dan LV, hipertrofi LV konsentrik. 
 
 **Diagnosis akhir:** 
 
