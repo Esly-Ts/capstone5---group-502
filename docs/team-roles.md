@@ -2,54 +2,58 @@
 
 ## Group 502
 
-This document describes the roles and responsibilities of each team member in the Capstone 5 project.
+This document records the currently documented team members and their working areas. The Capstone 5 assignment also asks the group to agree on role owners A-E and a keeper. Those A-E assignments must be confirmed by the group; they are not inferred or assigned here.
 
-### 1. Team Members
+### Team Members
 
-| No. | Name | Main Responsibility |
-|---|---|---|
-| 1 | Anin | Clinical Terminology Mapping |
-| 2 | Esly | Clinical Coding and Repository Management |
-| 3 | Dwina | AI Coding Audit and FHIR Interoperability |
+| Name | Current working area |
+|---|---|
+| Anindya Nasywa Azzahra (Anin) | Clinical terminology mapping |
+| Esly Tristiani | Clinical coding and repository management |
+| Dwina Rinata Palupi (Dwina) | AI coding audit and FHIR interoperability |
 
-### 2. Individual Responsibilities
+### Current Working Areas
 
-#### Anin
-- Conduct SNOMED CT terminology mapping.
-- Assist with KFA medication mapping.
-- Review clinical terminology consistency.
-- Support terminology verification using authoritative references.
+**Anin**
+- SNOMED CT terminology mapping.
+- KFA medication mapping.
+- LOINC laboratory mapping.
+- Terminology verification and consistency review.
 
-#### Esly
-- Conduct ICD-10 diagnosis coding.
-- Conduct ICD-9-CM procedure coding.
-- Maintain repository organization.
-- Review coding documentation and references.
+**Esly**
+- ICD-10 diagnosis coding.
+- ICD-9-CM procedure coding.
+- Repository organization.
+- Coding documentation and source references.
 
-#### Dwina
-- Prepare AI coding audit documentation.
-- Assist with FHIR resource mapping.
-- Support data model and interoperability documentation.
-- Assist with security and quality audit documentation.
+**Dwina**
+- AI coding audit documentation.
+- FHIR resource mapping and Bundle work.
+- Data model and interoperability documentation.
+- Support for security and quality audit documentation.
 
-### 3. Shared Responsibilities
+### Shared Responsibilities
 
-All team members are responsible for:
-- Reviewing project deliverables.
-- Verifying information before submission.
-- Maintaining documentation quality.
-- Participating in discussions and decision-making.
-- Recording individual work progress.
-- Reviewing each other's contributions.
+All members are responsible for:
+- Reviewing deliverables before submission.
+- Verifying coding and terminology decisions against required sources.
+- Recording individual contributions and AI use.
+- Reviewing another member's work where required.
+- Reporting blockers and unresolved disagreements.
 
-### 4. Collaboration Guidelines
+### Required Group Confirmation
 
-1. Each task must have a clearly assigned responsible member.
-2. Important deliverables must be reviewed by another team member.
-3. Changes to project files must be documented.
-4. Unverified information must not be presented as final.
-5. All members must contribute to the completion of the project.
+Before treating the role allocation as assignment-complete, the group must explicitly record:
+- The owner for each required role A, B, C, D, and E.
+- The designated keeper.
+- Any role shared by more than one member, if applicable.
 
-### 5. Note
+Do not assume that the current three-person working-area table automatically satisfies the A-E assignment.
 
-The division of responsibilities is intended to organize teamwork. All members remain collectively responsible for the quality and accuracy of the final Capstone 5 deliverables.
+### Collaboration Rules
+
+1. Assign one accountable owner to each deliverable.
+2. Record disagreements and their resolution.
+3. Keep AI suggestions separate from human-verified coding.
+4. Do not report unverified work as final.
+5. Keep changes traceable through commits and pull requests.
