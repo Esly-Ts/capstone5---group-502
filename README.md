@@ -58,7 +58,7 @@ The canonical assignment location for the ten fictional case files is `data/case
 
 ## Project Status
 
-The repository is being aligned with the Capstone 5 weekly requirements. Refer to [the weekly progress log](docs/weekly-progress.md) for deliverables and verification status.
+The repository is being aligned with the Capstone 5 weekly requirements. Refer to [the weekly progress log](docs/weekly-progress.md) for deliverables and verification status. The [Capstone 5 deliverables checklist](docs/capstone5-deliverables.md) tracks the assignment evidence required across Weeks 9-12.
 
 ## Disclaimer
 
