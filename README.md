@@ -1,10 +1,9 @@
-
 # Capstone 5 - Group 502
 ## From Case to Claim
 
 This repository contains the collaborative work of Group 502 for the Capstone 5 project, "From Case to Claim".
 
-The project focuses on processing fictional clinical cases through clinical coding, terminology mapping, health data interoperability, and healthcare information system development.
+The project processes fictional clinical cases through clinical coding, terminology mapping, health-data interoperability, and healthcare information-system development.
 
 ## Team Members
 
@@ -16,16 +15,14 @@ The project focuses on processing fictional clinical cases through clinical codi
 
 ## Project Scope
 
-The project activities include:
-
 1. Clinical case analysis.
-2. ICD-10 and ICD-9-CM coding.
-3. Clinical terminology mapping.
-4. FHIR interoperability and data mapping.
-5. Mini Electronic Medical Record (Mini-EMR) planning.
-6. INA-CBG and casemix-related documentation.
-7. AI-assisted coding and coding quality audit.
-8. Information security and data quality review.
+2. ICD-10 diagnosis and ICD-9-CM procedure coding.
+3. SNOMED CT, KFA, and LOINC terminology mapping.
+4. AI-assisted coding audit and manual-versus-AI comparison.
+5. Mini-EMR requirements, implementation, and testing.
+6. FHIR mapping, Bundle validation, and server exchange.
+7. INA-CBG/casemix claim documentation.
+8. Security, data-quality, user-acceptance, and project documentation.
 
 ## Repository Structure
 
@@ -33,30 +30,36 @@ The project activities include:
 .
 ├── README.md
 ├── AGENTS.md
-├── .gitignore
 ├── .env.example
-├── docs/
+├── .gitignore
 ├── data/
-├── week-09/
-├── week-10/
-├── worklog/
-└── audit/
+│   └── cases/
+│       ├── case01.md
+│       ├── ...
+│       └── case10.md
+├── docs/
+│   ├── team-roles.md
+│   └── weekly-progress.md
+└── cases/
+    └── README.md
 ```
+
+The canonical assignment location for the ten fictional case files is `data/cases/`. Do not maintain a second copy of the cases in another directory.
 
 ## Working Principles
 
-- Use fictional case data provided for the project.
-- Maintain accuracy and consistency in clinical coding.
-- Verify terminology mappings using appropriate references.
-- Document assumptions and uncertainties.
-- Keep project documentation organized.
-- Record AI usage transparently.
-- Do not upload real patient information or confidential credentials.
+- Use only the fictional cases supplied for this project.
+- Never upload real patient data, identifiable health information, or confidential credentials.
+- Do not invent diagnoses, procedures, clinical findings, coding results, or test evidence.
+- Verify codes and terminology against the required authoritative references and record source URLs.
+- Preserve each case's original clinical meaning.
+- Clearly label AI suggestions and obtain human review before treating them as final.
+- Record actual progress; do not mark a deliverable complete until evidence has been reviewed.
 
 ## Project Status
 
-This repository is under development. Each deliverable will be updated as the group completes the corresponding activities.
+The repository is being aligned with the Capstone 5 weekly requirements. Refer to [the weekly progress log](docs/weekly-progress.md) for deliverables and verification status.
 
 ## Disclaimer
 
-All patient cases and clinical information used in this project are fictional and intended for educational purposes only.
+All patient cases and clinical information in this repository are fictional and intended for educational purposes only.
