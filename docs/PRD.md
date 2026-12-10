@@ -53,9 +53,9 @@ The seven required features from Capstone 5 Part 4.1:
 | US-02 | Enter and view a case | As a coder, I want to enter and view the patient identity, encounter, diagnoses, procedures, laboratory results, and drugs for a fictional case so that the case record is organized in one place. |
 | US-03 | Code check | As a coder, I want the system to accept only codes present in the approved workbooks so that unsupported or mistyped codes are rejected before export. |
 | US-04 | FHIR export | As a coder, I want to generate an R4 Bundle for a selected case so that its structured data can be validated before transmission. |
-| US-05 | Send to server | As an interoperability user, I want to send a validated bundle to a non-production test server and see its response so that I can record returned resource IDs or understand an error. |
+| US-05 | Send to server | As a coder, I want to send a validated bundle to a non-production test server and see its response so that I can record returned resource IDs or understand an error. |
 | US-06 | Claim check | As a casemix officer, I want to see the proposed CBG, an indicative tariff, and missing-data or rule flags so that I can review whether the fictional case is ready for further claim work. |
-| US-07 | Audit trail | As an authorized reviewer, I want every case change to record who changed what, the old and new values, and when it happened so that changes can be traced. |
+| US-07 | Audit trail | As an admin, I want every case change to record who changed what, the old and new values, and when it happened so that changes can be traced. |
 
 ## 4. Checks (Situation → Action → Result)
 
