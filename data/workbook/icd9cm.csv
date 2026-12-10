@@ -1,35 +1,35 @@
 case_id,element,source_text,code,display,extra,source_url,coded_by,checked_by,date,note
 A-01,Procedure,Foto toraks,87.44,"87.44 Routine chest x-ray, so described",ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Nebulisasi,93.94,93.94 Respiratory medication administered by nebulizer,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-01,Procedure,Nebulisasi,93.94,93.94 Respiratory medication administered by nebulizer,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-01,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-02,Procedure,Apendektomi laparoskopik,47.01,47.01 Laparoscopic appendectomy,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,USG abdomen dan retroperitoneum,88.76,88.76 Diagnostic ultrasound of abdomen and retroperitoneum,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Biopsi terbuka usus besar (PA),45.26,45.26 Open biopsy of large intestine,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-02,Procedure,USG abdomen dan retroperitoneum,88.76,88.76 Diagnostic ultrasound of abdomen and retroperitoneum,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-02,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-02,Procedure,Biopsi terbuka usus besar (PA),45.26,45.26 Open biopsy of large intestine,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-03,Procedure,Sectio caesarea segmen bawah rahim,74.1,74.1 Low cervical cesarean section,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-03,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-04,Procedure,USG abdomen dan retroperitoneum,88.76,88.76 Diagnostic ultrasound of abdomen and retroperitoneum,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Rehidrasi/infus elektrolit,99.18,99.18 Injection or infusion of electrolytes,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-04,Procedure,Rehidrasi/infus elektrolit,99.18,99.18 Injection or infusion of electrolytes,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-04,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,anin,dwina,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-05,Procedure,CT scan kepala,87.03,87.03 Computerized axial tomography of head,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,EKG,89.52,89.52 Electrocardiogram,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Fisioterapi,93.39,93.39 Other physical therapy,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-05,Procedure,EKG,89.52,89.52 Electrocardiogram,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-05,Procedure,Fisioterapi,93.39,93.39 Other physical therapy,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-05,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-06,Procedure,Rehidrasi/infus elektrolit,99.18,99.18 Injection or infusion of electrolytes,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-06,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-07,Procedure,EKG,89.52,89.52 Electrocardiogram,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Foto toraks,87.44,"87.44 Routine chest x-ray, so described",ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Ekokardiografi transtorakal,88.72,88.72 Diagnostic ultrasound of heart,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemasangan kateter urin,57.94,57.94 Insertion of indwelling urinary catheter,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-07,Procedure,Foto toraks,87.44,"87.44 Routine chest x-ray, so described",ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-07,Procedure,Ekokardiografi transtorakal,88.72,88.72 Diagnostic ultrasound of heart,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-07,Procedure,Pemasangan kateter urin,57.94,57.94 Insertion of indwelling urinary catheter,ICD 9-CM,ICD-9CM.pdf,esly,anin,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-08,Procedure,ORIF radius distal dextra dengan plate dan screw,79.32,79.3 Open reduction of fracture with internal fixation,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Tindakan pada tulang (kode sebagaimana tertulis),78.13,78.1 Application of external fixator device,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Rontgen kontrol pascaoperasi,88.22,88.22 Skeletal x-ray of elbow and forearm,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-08,Procedure,Tindakan pada tulang (kode sebagaimana tertulis),78.13,78.1 Application of external fixator device,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-08,Procedure,Rontgen kontrol pascaoperasi,88.22,88.22 Skeletal x-ray of elbow and forearm,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-08,Procedure,Pemeriksaan darah mikroskopik lainnya,90.59,90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-09,Procedure,Hemodialisis,39.95,39.95 Hemodialysis,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Transfusi PRC,99.04,99.04 Transfusion of packed cells,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Pemeriksaan darah mikroskopik lainnya,"90,59",90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-09,Procedure,Transfusi PRC,99.04,99.04 Transfusion of packed cells,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-09,Procedure,Pemeriksaan darah mikroskopik lainnya,"90,59",90.59 Microscopic examination of blood,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
 A-10,Procedure,Fakoemulsifikasi,13.41,13.41 Phacoemulsification and aspiration of cataract,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Implantasi IOL,13.71,"13.71 Insertion of intraocular lens prosthesis at time of cataract
+A-10,Procedure,Implantasi IOL,13.71,"13.71 Insertion of intraocular lens prosthesis at time of cataract
 extraction, one-stage",ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Anestesi topikal (sebagaimana ditulis),99.29,99.29 Injection or infusion of other therapeutic or prophylactic substance,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
-,Procedure,Oftalmoskopi,16.21,16.21 Ophthalmoscopy,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-10,Procedure,Anestesi topikal (sebagaimana ditulis),99.29,99.29 Injection or infusion of other therapeutic or prophylactic substance,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
+A-10,Procedure,Oftalmoskopi,16.21,16.21 Ophthalmoscopy,ICD 9-CM,ICD-9CM.pdf,dwina,esly,25-Nov-2026,Transcribed from resume; verify code validity before production use
