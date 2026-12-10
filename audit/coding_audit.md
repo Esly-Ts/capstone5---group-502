@@ -6,7 +6,7 @@
 - **Coding systems included:** ICD-10 (WHO) for diagnoses and ICD-9-CM for procedures.
 - **AI tool/model and version:** Not recorded in `audit/ai_codes.csv`; therefore the exact AI tool, model, and version cannot be identified from the repository.
 - **Date of review:** 2026-12-10.
-- **Comparison files:** Manual codes are taken from `data/cases/case01.md`–`case10.md`; AI suggestions are taken from `audit/ai_codes.csv`. The AI file is named `ai_codes.csv` (not `ai_codes.csv`).
+- **Comparison files:** Manual codes are taken from `data/cases/case01.md`–`case10.md`; AI suggestions are taken from `audit/ai_codes.csv`. The AI file is named `ai_codes.csv`.
 
 ## 2. Method
 
