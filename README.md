@@ -43,6 +43,7 @@ The following is the current repository layout. Later-week folders are added whe
 ├── docs/
 │   ├── access.md
 │   ├── capstone5-deliverables.md
+│   ├── project-overview.md
 │   ├── team-roles.md
 │   └── weekly-progress.md
 └── worklog/                   # one worklog per student
