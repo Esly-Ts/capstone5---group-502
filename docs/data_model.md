@@ -202,4 +202,4 @@ Before final bundles are built, record the guide title/version and the exact pro
 - ICD-9-CM system: http://hl7.org/fhir/sid/icd-9-cm
 - LOINC system: http://loinc.org
 - UCUM system: http://unitsofmeasure.org
-- SATUSEHAT Platform resource documentation: Encounter, Condition, Observation, and Medication pages (see URLs in the verification register).
+- SATUSEHAT Platform resource documentation: [Encounter](https://satusehat.kemkes.go.id/platform/docs/id/fhir/resources/encounter/), [Condition](https://satusehat.kemkes.go.id/platform/docs/id/fhir/resources/condition/), [Observation](https://satusehat.kemkes.go.id/platform/docs/id/fhir/resources/observation/), and [Medication](https://satusehat.kemkes.go.id/platform/docs/id/fhir/resources/medication/).
