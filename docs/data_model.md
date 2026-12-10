@@ -164,7 +164,7 @@ The exact profile cardinalities and mandatory references must be checked against
 | ICD-9-CM | http://hl7.org/fhir/sid/icd-9-cm | Procedures |
 | LOINC | http://loinc.org | Laboratory observations |
 | UCUM | http://unitsofmeasure.org | Units for quantitative results |
-| KFA | Pending verification | Medication code; retrieve exact URI from the SATUSEHAT medication guide |
+| KFA | http://sys-ids.kemkes.go.id/kfa | Medication.code.coding for KFA-coded non-compounded medicines; verify the correct KFA concept/level for each item |
 
 Do not generate final Medication resources until the KFA code system URI and required KFA coding level have been verified.
 
@@ -172,22 +172,22 @@ Do not generate final Medication resources until the KFA code system URI and req
 
 The Week 10 brief specifically asks the group to read the SATUSEHAT playbook for Encounter, Condition, Observation, and Medication and record requirements not yet present in the model.
 
-The current repository review has not yet established which exact playbook version/profile the group will use. Therefore, this section is a verification register, not a claim that the requirements below are complete.
+The current SATUSEHAT Platform resource documentation was reviewed for Encounter, Condition, Observation, and Medication. These resource pages explain element mappings and note that mandatory status can depend on the relevant interoperability use case. They do not by themselves replace the use-case-specific playbook. This section records confirmed points and remaining profile checks.
 
 | Resource | Items to verify in current SATUSEHAT playbook | Current status |
 |---|---|---|
-| Encounter | Required status/class, subject, period, service provider, location, participant/practitioner references, diagnosis references, and profile-specific extensions | Pending source review |
-| Condition | Required clinicalStatus/verificationStatus, category, code, subject, encounter, onset/recorded date, and profile constraints | Pending source review |
-| Observation | Required status, category, LOINC code, subject, encounter, effective time, value type, unit, and specimen constraints | Pending source review |
-| Medication / MedicationRequest | Required KFA code system URI and KFA level, medication reference, status/intent, subject, encounter, dosage, route, requester, and profile-specific extensions | Pending source review |
-| Shared references | Whether Organization, Location, Practitioner, and related references are mandatory and how they must be represented | Pending source review |
+| Encounter | Platform docs identify identifier and status as mandatory in the general mapping; status history includes arrived, in-progress, and finished states. Period start/end are documented as encounter timing. Verify use-case-specific subject, class, service provider, location, participant, and diagnosis requirements. | General mapping reviewed; exact inpatient profile pending |
+| Condition | Platform docs state one Condition payload reports one ICD-10 diagnosis; multiple diagnoses require separate Condition payloads. Review clinicalStatus, verificationStatus, code, subject, encounter, and local identifier requirements for the selected use case. | General mapping reviewed; exact inpatient profile pending |
+| Observation | Platform docs identify status as mandatory and describe category, code, subject, encounter, effective time, value, and specimen mappings. Laboratory values must retain LOINC and UCUM coding. Confirm mandatory elements for the selected use case and result type. | General mapping reviewed; exact inpatient profile pending |
+| Medication / MedicationRequest | Medication and MedicationRequest are sent together for a prescription; each pair represents one medicine. For non-compounded medicines, Medication.code uses KFA. The platform page shows KFA system URI http://sys-ids.kemkes.go.id/kfa. Verify required MedicationRequest elements, dosage, route, requester, and the exact KFA concept level for each workbook item. | General mapping reviewed; exact use-case requirements and KFA row validity pending |
+| Shared references | Check Organization, Location, Practitioner, and other master references against the selected inpatient workflow; the generic resource pages alone do not establish every mandatory reference. | Pending use-case review |
 
 Before final bundles are built, record the guide title/version and the exact profile URLs checked, then update this table with each mandatory field, its source, and whether the case data supplies it.
 
 ## 6. Known gaps and decisions
 
 1. data/identities.csv has not yet been created because approved dummy identity records have not been supplied or confirmed. Do not invent names or identifiers. Obtain the test-server identity set or lecturer-approved obviously fake identifiers first.
-2. The KFA system URI and required KFA coding level are not verified yet.
+2. The generic SATUSEHAT Medication resource documentation identifies the KFA system URI as http://sys-ids.kemkes.go.id/kfa. The exact KFA item/level for every workbook row still needs verification.
 3. The ICD-9-CM workbook currently contains a local filename in source_url rather than a verifiable public source URL; confirm the source before treating procedure codings as final.
 4. Several workbook entries are marked Candidate or require re-verification. Bundle generation must stop for any missing or unverified code rather than inventing a replacement.
 5. Exact SATUSEHAT profile requirements are pending review of the current playbook.
@@ -202,4 +202,4 @@ Before final bundles are built, record the guide title/version and the exact pro
 - ICD-9-CM system: http://hl7.org/fhir/sid/icd-9-cm
 - LOINC system: http://loinc.org
 - UCUM system: http://unitsofmeasure.org
-- SATUSEHAT playbook and medication guide: exact current documents/versions to be recorded after review.
+- SATUSEHAT Platform resource documentation: Encounter, Condition, Observation, and Medication pages (see URLs in the verification register).
